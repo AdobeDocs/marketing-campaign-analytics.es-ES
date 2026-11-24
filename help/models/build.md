@@ -35,7 +35,7 @@ topic_v2:
 source-git-commit: 1e187d334357fc2696b7a15796d669f9632b63cb
 workflow-type: tm+mt
 source-wordcount: '2134'
-ht-degree: 8%
+ht-degree: 10%
 ---
 # Modelos de compilación
 
@@ -283,7 +283,7 @@ Para programar la puntuación y la formación del modelo:
 >[!CONTEXTUALHELP]
 >id="model_enable_cja"
 >title="Habilitar Customer Journey Analytics"
->abstract="Para que los datos de puntuación estén disponibles para informes y análisis en Customer Journey Analytics, habilite esta configuración. Una vez activado, debe eliminar el modelo para desactivar esta configuración."
+>abstract="Para que los datos de puntuación estén disponibles para la creación de informes y análisis en Customer Journey Analytics, active esta configuración. Una vez activada, debe eliminar el modelo para desactivarla."
 
 {{release-limited-testing-section}}
 
